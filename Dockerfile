@@ -1,84 +1,33 @@
-FROM node:22-bookworm-slim
+FROM ghcr.io/pixlcore/xyops@sha256:b4fae4b6dd261befc7c76d5eef7f94893bc7a6a2ebf85e9286b83a87ab5b0145
 
-LABEL org.opencontainers.image.source="https://github.com/pixlcore/xyops"
-LABEL org.opencontainers.image.description="A complete task scheduler and server monitoring system."
-LABEL org.opencontainers.image.licenses="BSD-3-Clause"
+# Copia i file JS tradotti in italiano e l'HTML del menu
+COPY htdocs/js/ /opt/xyops/htdocs/js/
+COPY index.html /opt/xyops/htdocs/index.html
 
-ENV DEBIAN_FRONTEND=noninteractive
+# Copia i file di documentazione tradotti in italiano
+COPY docs/ /opt/xyops/docs/
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
-	zip unzip xz-utils bzip2 procps lsof \
-    iputils-ping \
-    dnsutils \
-    openssh-client \
-    net-tools \
-    curl \
-    wget \
-    vim \
-    less \
-    sudo \
-	iproute2 \
-	tzdata \
-	build-essential \
-	python3 \
-	python3-distutils \
-    python3-setuptools \
-    pkg-config \
-	libc6-dev \
-	libssl-dev \
-	zlib1g-dev \
-	libffi-dev \
-	git \
-	ca-certificates \
-	gnupg
+# Sovrascrive ui.json con i titoli della sidebar tradotti
+COPY ui.json /opt/xyops/internal/ui.json
 
-# install docker cli
-RUN . /etc/os-release; \
-  install -m 0755 -d /etc/apt/keyrings; \
-  curl -fsSL "https://download.docker.com/linux/$ID/gpg" -o /etc/apt/keyrings/docker.asc; \
-  chmod a+r /etc/apt/keyrings/docker.asc; \
-  ARCH=$(dpkg --print-architecture); \
-  echo "deb [arch=$ARCH signed-by=/etc/apt/keyrings/docker.asc] \
-  https://download.docker.com/linux/$ID ${UBUNTU_CODENAME:-$VERSION_CODENAME} stable" \
-  > /etc/apt/sources.list.d/docker.list; \
-  apt-get update && apt-get install -y --no-install-recommends docker-ce-cli;
+# Sovrascrive i template email con quelli tradotti in italiano
+COPY emails/ /opt/xyops/conf/emails/
 
-# cleanup apt
-RUN apt-get clean && rm -rf /var/lib/apt/lists/*
+# Patch sidebar: traduce i nomi dei menu di ricerca in italiano
+COPY patch-sidebar.py /tmp/patch-sidebar.py
+RUN python3 /tmp/patch-sidebar.py /opt/xyops/internal/setup.json && \
+    python3 /tmp/patch-sidebar.py /opt/xyops/conf/config.json && \
+    rm /tmp/patch-sidebar.py
 
-# install uv
-RUN curl -LsSf https://astral.sh/uv/install.sh | sh
-RUN mv /root/.local/bin/uv /usr/local/bin/uv
-RUN mv /root/.local/bin/uvx /usr/local/bin/uvx
+# Rigenera index.html.gz
+RUN gzip -k -f /opt/xyops/htdocs/index.html
 
-WORKDIR /opt/xyops
-COPY . .
-
-ENV XYOPS_foreground=true
-ENV XYOPS_color=true
-ENV XYOPS_echo="xyOps Transaction Error error API Unbase Action Comm Job Workflow Maint Multi Scheduler SSO User Ticket Alert"
-
-RUN npm install
-
-# Fix permission issue with useragent-ng (sigh)
-RUN chmod 644 node_modules/useragent-ng/lib/regexps.js
-
-RUN node bin/build.js dist
-
-# install xysat locally
-RUN mkdir /opt/xyops/satellite; \
-  cd /opt/xyops/satellite; \
-  curl -L https://github.com/pixlcore/xysat/archive/main.tar.gz | tar zxvf - --strip-components 1; \
-  npm install; \
-  cd /opt/xyops;
-
-RUN mkdir -p data
-VOLUME /opt/xyops/data
-
-RUN mkdir -p logs
-RUN mkdir -p temp
-
-EXPOSE 5522/tcp
-EXPOSE 5523/tcp
-
-CMD ["bash", "bin/container-start.sh"]
+# Rigenera _combo.js con le stringhe italiane
+# Usa index-dev.html come lista ordinata dei sorgenti (esclude /api/app/config)
+RUN cd /opt/xyops && \
+    echo "/* Copyright (c) PixlCore LLC. */" > htdocs/js/_combo.js && \
+    grep -oP '(?<=src=")[^"]+(?=")' htdocs/index-dev.html | grep -v '^/api/' | while read src; do \
+        file="htdocs${src}"; \
+        [ -f "$file" ] && cat "$file" >> htdocs/js/_combo.js || echo "SKIP: $file" >&2; \
+    done && \
+    gzip -k -f htdocs/js/_combo.js

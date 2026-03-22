@@ -826,6 +826,20 @@
 			"intros.alert_add_to_ticket": "Allega l'alert corrente a un ticket esistente.",
 			"menu_bits.generic_none": "(Nessuno)",
 			"menu_bits.generic_loading": "Caricamento..."
+		},
+		"Sidebar": {
+			"section_job_searches": { "en": "Job Searches", "it": "Ricerche Job" },
+			"section_ticket_searches": { "en": "Ticket Searches", "it": "Ricerche Ticket" },
+			"search_all_completed": { "en": "All Completed", "it": "Tutti i Completati" },
+			"search_successes": { "en": "Successes", "it": "Successi" },
+			"search_errors": { "en": "Errors", "it": "Errori" },
+			"search_warnings": { "en": "Warnings", "it": "Avvisi" },
+			"search_criticals": { "en": "Criticals", "it": "Critici" },
+			"search_all_tickets": { "en": "All Tickets", "it": "Tutti i Ticket" },
+			"search_open_tickets": { "en": "Open Tickets", "it": "Ticket Aperti" },
+			"search_overdue_tickets": { "en": "Overdue Tickets", "it": "Ticket Scaduti" },
+			"search_my_inbox": { "en": "My InBox", "it": "La Mia Posta" },
+			"search_my_drafts": { "en": "My Drafts", "it": "Le Mie Bozze" }
 		}
 	}
 }
