@@ -1,0 +1,12 @@
+<!-- To: {{user.email}} -->
+<!-- Subject: Benvenuto su {{config.client.name}}! -->
+<!-- Title: Benvenuto! -->
+<!-- Button: Accedi | {{self_url}} -->
+
+Ciao {{user.full_name}},
+
+Benvenuto su {{config.client.name}}! Il nome utente del tuo nuovo account è `{{user.username}}`. Puoi accedere al tuo nuovo account cliccando sul seguente link, oppure copiandolo e incollandolo nel tuo browser:
+
+{{self_url}}
+
+Buona giornata!

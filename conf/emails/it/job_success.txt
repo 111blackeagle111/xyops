@@ -1,0 +1,36 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: ✅ {{config.client.name}} Job completato con successo: {{event.title}} -->
+<!-- Title: Job completato -->
+<!-- Button: Visualizza dettagli | {{links.job_details}} -->
+
+Il seguente job di {{config.client.name}} è stato completato con successo:
+
+- **Job ID:** `{{job.id}}`
+- **Evento:** {{event.title}}
+- **Categoria:** {{category.title}}
+- **Plugin:** {{plugin.title}}
+- **Server:** {{nice_server}}
+- **PID:** {{job.pid}}
+- **Completato:** {{display.date_time}}
+- **Tempo trascorso:** {{display.elapsed}}
+- **Metriche prestazioni:** `{{display.perf}}`
+- **Utilizzo medio memoria:** {{display.mem}}
+- **Utilizzo medio CPU:** {{display.cpu}}
+
+### Link:
+- [Dettagli job]({{links.job_details}})
+- [Scarica log]({{links.job_log}}) ({{display.log_size}})
+
+### File job:
+{{links.job_files}}
+
+### Output job:
+```text
+{{log_excerpt}}
+```
+
+### Contenuto utente:
+{{user_content}}
+
+### Note evento:
+{{job.notes}}

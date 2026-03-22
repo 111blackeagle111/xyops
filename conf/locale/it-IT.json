@@ -1,0 +1,831 @@
+{
+	"locale": "it-IT",
+	"label": "Italiano (Italia)",
+	"Strings": {
+		"UI": {
+			"Login": {
+				"window_title": { "en": "Login", "it": "Accesso" },
+				"dialog_title": { "en": "User Login", "it": "Accesso utente" },
+				"dialog_intro": { "en": "Enter the username and password associated with your {name} account.", "it": "Inserire il nome utente e la password associati al proprio account {name}." },
+				"label_username": { "en": "Username:", "it": "Nome utente:" },
+				"label_password": { "en": "Password:", "it": "Password:" },
+				"btn_forgot_password": { "en": "Forgot Password...", "it": "Password dimenticata..." },
+				"btn_login": { "en": "Login", "it": "Accedi" },
+				"progress_logging_in": { "en": "Logging in...", "it": "Accesso in corso..." },
+				"change_password_title": { "en": "Change Password", "it": "Cambia password" },
+				"change_password_intro": { "en": "Please change your account password to something more secure.", "it": "Cambiare la password dell'account con una piu' sicura." },
+				"label_current_password": { "en": "Current Password:", "it": "Password attuale:" },
+				"label_new_password": { "en": "New Password:", "it": "Nuova password:" },
+				"caption_current_password": { "en": "Enter your current account password here.", "it": "Inserire la password attuale dell'account." },
+				"caption_new_password": { "en": "Enter a new password for your account here.", "it": "Inserire una nuova password per l'account." },
+				"btn_change_password": { "en": "Change Password", "it": "Cambia password" },
+				"error_current_password": { "en": "Please enter your current account password.", "it": "Inserire la password attuale dell'account." },
+				"error_new_password": { "en": "Please enter a new password for your account.", "it": "Inserire una nuova password per l'account." },
+				"progress_changing_password": { "en": "Changing password...", "it": "Modifica password in corso..." },
+				"msg_password_updated": { "en": "Your account password was updated successfully.", "it": "La password dell'account e' stata aggiornata con successo." },
+				"create_account_title": { "en": "Create Account", "it": "Crea account" },
+				"create_account_intro": { "en": "Fill out this form to sign up for {name}.", "it": "Compilare il modulo per registrarsi a {name}." },
+				"label_display_name": { "en": "Display Name:", "it": "Nome visualizzato:" },
+				"label_email_address": { "en": "Email Address:", "it": "Indirizzo e-mail:" },
+				"label_terms": { "en": "Terms:", "it": "Termini:" },
+				"label_terms_agree": { "en": "I agree to the terms and conditions.", "it": "Accetto i termini e le condizioni." },
+				"caption_username": { "en": "Enter a unique alphanumeric username for your account.", "it": "Inserire un nome utente alfanumerico univoco per il proprio account." },
+				"caption_password": { "en": "Enter a secure password that you will not forget.", "it": "Inserire una password sicura che non si dimentichera'." },
+				"caption_display_name": { "en": "Your name will be used for display purposes only.", "it": "Il nome sara' utilizzato solo a scopo di visualizzazione." },
+				"caption_email": { "en": "We will never send you unsoliticed e-mails.", "it": "Non verra' mai inviata posta indesiderata." },
+				"btn_cancel": { "en": "Cancel", "it": "Annulla" },
+				"btn_create": { "en": "Create", "it": "Crea" },
+				"error_enter_username": { "en": "Please enter a username for your account.", "it": "Inserire un nome utente per l'account." },
+				"error_username_format": { "en": "Please make sure your username contains only alphanumerics, dashes and periods.", "it": "Il nome utente puo' contenere solo caratteri alfanumerici, trattini e punti." },
+				"error_enter_email": { "en": "Please enter an e-mail address where you can be reached.", "it": "Inserire un indirizzo e-mail valido." },
+				"error_email_format": { "en": "The e-mail address you entered does not appear to be correct.", "it": "L'indirizzo e-mail inserito non sembra essere corretto." },
+				"error_enter_fullname": { "en": "Please enter your first and last names. These are used only for display purposes.", "it": "Inserire nome e cognome. Vengono utilizzati solo per la visualizzazione." },
+				"error_enter_password": { "en": "Please enter a secure password to protect your account.", "it": "Inserire una password sicura per proteggere l'account." },
+				"error_accept_terms": { "en": "You must accept the terms & conditions to create your account.", "it": "E' necessario accettare i termini e le condizioni per creare l'account." },
+				"progress_creating_account": { "en": "Creating account...", "it": "Creazione account in corso..." },
+				"msg_account_created": { "en": "Account created successfully.", "it": "Account creato con successo." },
+				"forgot_password_title": { "en": "Forgot Password", "it": "Password dimenticata" },
+				"forgot_password_intro": { "en": "Please enter the username and e-mail address associated with your account, and we will send you instructions for resetting your password.", "it": "Inserire il nome utente e l'indirizzo e-mail associati all'account. Verranno inviate le istruzioni per reimpostare la password." },
+				"btn_send_email": { "en": "Send Email", "it": "Invia e-mail" },
+				"progress_sending_email": { "en": "Sending Email...", "it": "Invio e-mail in corso..." },
+				"msg_check_email": { "en": "Please check your email for password reset instructions.", "it": "Controllare la propria e-mail per le istruzioni di reimpostazione della password." },
+				"error_email_not_correct": { "en": "The email address you entered does not appear to be correct.", "it": "L'indirizzo e-mail inserito non sembra essere corretto." },
+				"error_username_not_correct": { "en": "The username you entered does not appear to be correct.", "it": "Il nome utente inserito non sembra essere corretto." },
+				"reset_password_title": { "en": "Reset Password", "it": "Reimposta password" },
+				"reset_password_intro": { "en": "Please enter a new password for your account.", "it": "Inserire una nuova password per l'account." },
+				"btn_reset_password": { "en": "Reset Password", "it": "Reimposta password" },
+				"progress_resetting_password": { "en": "Resetting password...", "it": "Reimpostazione password in corso..." },
+				"msg_password_reset": { "en": "Your password was reset successfully.", "it": "La password e' stata reimpostata con successo." }
+			},
+			"Dashboard": {
+				"progress_aborting_job": { "en": "Aborting Job...", "it": "Interruzione job..." },
+				"progress_flushing_queue": { "en": "Flushing Queue...", "it": "Svuotamento coda..." },
+				"msg_queue_flushed": { "en": "The event queue was flushed successfully.", "it": "La coda eventi e' stata svuotata con successo." }
+			},
+			"Job": {
+				"window_title_completed": { "en": "Completed Job: #{id}", "it": "Job completato: #{id}" },
+				"window_title_live": { "en": "Live Job Progress: #{id}", "it": "Job in esecuzione: #{id}" },
+				"msg_suspended": { "en": "This job has been suspended, and requires manual user intervention. Click to resume...", "it": "Questo job e' stato sospeso e richiede un intervento manuale. Clicca per riprendere..." },
+				"progress_resuming_job": { "en": "Resuming Job...", "it": "Ripresa job in corso..." },
+				"msg_job_resumed": { "en": "The job was resumed successfully.", "it": "Il job e' stato ripreso con successo." },
+				"error_enter_ticket_subject": { "en": "Please enter a subject line for the ticket.", "it": "Inserisci un oggetto per il ticket." },
+				"progress_creating_ticket": { "en": "Creating Ticket...", "it": "Creazione ticket in corso..." },
+				"msg_ticket_created": { "en": "Ticket successfully created.", "it": "Ticket creato con successo." },
+				"error_select_ticket": { "en": "Please select a ticket to attach the job to.", "it": "Seleziona un ticket a cui collegare il job." },
+				"error_already_attached": { "en": "The job is already attached to that ticket.", "it": "Il job e' gia' collegato a quel ticket." },
+				"progress_updating_ticket": { "en": "Updating Ticket...", "it": "Aggiornamento ticket in corso..." },
+				"msg_job_added_to_ticket": { "en": "Job successfully added to ticket.", "it": "Job aggiunto al ticket con successo." },
+				"msg_data_copied": { "en": "The data was copied to your clipboard.", "it": "I dati sono stati copiati negli appunti." },
+				"msg_workflow_suspended": { "en": "One or more workflow jobs have been suspended, and require manual user intervention.", "it": "Uno o piu' job del workflow sono stati sospesi e richiedono un intervento manuale." },
+				"progress_aborting_job": { "en": "Aborting Job...", "it": "Interruzione job in corso..." },
+				"progress_saving_tags": { "en": "Saving Tags...", "it": "Salvataggio tag in corso..." },
+				"progress_removing_ticket": { "en": "Removing Ticket...", "it": "Rimozione ticket in corso..." },
+				"msg_ticket_removed": { "en": "Ticket successfully removed.", "it": "Ticket rimosso con successo." },
+				"progress_deleting_file": { "en": "Deleting File...", "it": "Eliminazione file in corso..." },
+				"msg_file_deleted": { "en": "Job file \"{filename}\" was deleted successfully.", "it": "File job \"{filename}\" eliminato con successo." },
+				"progress_deleting_job": { "en": "Deleting Job...", "it": "Eliminazione job in corso..." },
+				"msg_job_deleted": { "en": "Job ID \"{id}\" was deleted successfully.", "it": "ID job \"{id}\" eliminato con successo." },
+				"error_adhoc_rerun": { "en": "Sorry, this adhoc workflow job cannot run independently. Please rerun the parent workflow job instead.", "it": "Questo job workflow adhoc non puo' essere eseguito in modo indipendente. Rieseguire invece il job workflow padre." },
+				"confirm_run_again_title": { "en": "Run Job Again", "it": "Esegui job di nuovo" },
+				"confirm_run_again_btn": { "en": "Run Now", "it": "Esegui ora" },
+				"progress_launching_job": { "en": "Launching Job...", "it": "Avvio job in corso..." },
+				"msg_notify_enabled": { "en": "You will be notified via email when the job completes.", "it": "Sarai notificato via email al completamento del job." },
+				"msg_notify_disabled": { "en": "You will no longer be notified regarding this job.", "it": "Non sarai piu' notificato riguardo questo job." },
+				"msg_json_copied": { "en": "Job data JSON copied to your clipboard.", "it": "JSON dati job copiato negli appunti." },
+				"label_user_params": { "en": "User Params:", "it": "Parametri utente:" }
+			},
+			"Search": {
+				"window_title": { "en": "Job Search", "it": "Ricerca job" },
+				"progress_bulk_delete": { "en": "Starting Bulk Delete...", "it": "Avvio eliminazione in blocco..." },
+				"msg_bulk_delete_started": { "en": "Your bulk delete job was started in the background. You can monitor its progress on the Dashboard.", "it": "Il job di eliminazione in blocco e' stato avviato in background. E' possibile monitorarne l'avanzamento nel Dashboard." },
+				"error_enter_preset_name": { "en": "Please enter a name for the search preset before saving.", "it": "Inserire un nome per il preset di ricerca prima di salvare." },
+				"progress_saving_preset": { "en": "Saving preset...", "it": "Salvataggio preset..." },
+				"msg_preset_saved": { "en": "Your search preset was saved successfully.", "it": "Il preset di ricerca e' stato salvato con successo." },
+				"error_cannot_delete_default": { "en": "Sorry, you cannot delete the default search preset.", "it": "Impossibile eliminare il preset di ricerca predefinito." },
+				"progress_saving_settings": { "en": "Saving settings...", "it": "Salvataggio impostazioni..." },
+				"msg_preset_deleted": { "en": "Your search preset was successfully deleted.", "it": "Il preset di ricerca e' stato eliminato con successo." }
+			},
+			"Alerts": {
+				"window_title": { "en": "Alert History", "it": "Storico alert" },
+				"label_alert_type": { "en": "Alert Type:", "it": "Tipo alert:" },
+				"label_server": { "en": "Server:", "it": "Server:" },
+				"label_group": { "en": "Group:", "it": "Gruppo:" },
+				"label_date_range": { "en": "Date Range:", "it": "Intervallo date:" },
+				"label_sort_results": { "en": "Sort Results:", "it": "Ordina risultati:" },
+				"progress_bulk_delete": { "en": "Starting Bulk Delete...", "it": "Avvio eliminazione in blocco..." },
+				"error_enter_ticket_subject": { "en": "Please enter a subject line for the ticket.", "it": "Inserire un oggetto per il ticket." },
+				"progress_creating_ticket": { "en": "Creating Ticket...", "it": "Creazione ticket..." },
+				"msg_ticket_created": { "en": "Ticket successfully created.", "it": "Ticket creato con successo." },
+				"error_select_ticket": { "en": "Please select a ticket to attach the alert to.", "it": "Selezionare un ticket a cui allegare l'alert." },
+				"error_already_attached": { "en": "The alert is already attached to that ticket.", "it": "L'alert e' gia' allegato a quel ticket." },
+				"progress_updating_ticket": { "en": "Updating Ticket...", "it": "Aggiornamento ticket..." },
+				"msg_alert_added_to_ticket": { "en": "Alert successfully added to ticket.", "it": "Alert aggiunto al ticket con successo." },
+				"progress_removing_ticket": { "en": "Removing Ticket...", "it": "Rimozione ticket..." },
+				"msg_ticket_removed": { "en": "Ticket successfully removed.", "it": "Ticket rimosso con successo." },
+				"progress_deleting_alert": { "en": "Deleting Alert...", "it": "Eliminazione alert..." }
+			},
+			"Snapshots": {
+				"window_title": { "en": "Snapshot History", "it": "Storico snapshot" },
+				"window_title_view": { "en": "Viewing Snapshot #{id}", "it": "Visualizzazione istantanea #{id}" },
+				"label_snapshot_source": { "en": "Snapshot Source:", "it": "Sorgente snapshot:" },
+				"progress_bulk_delete": { "en": "Starting Bulk Delete...", "it": "Avvio eliminazione in blocco..." },
+				"progress_deleting_snapshot": { "en": "Deleting Snapshot...", "it": "Eliminazione snapshot..." }
+			},
+			"Tickets": {
+				"window_title": { "en": "Ticket Search", "it": "Ricerca ticket" },
+				"window_title_new": { "en": "New Ticket", "it": "Nuovo Ticket" },
+				"label_type": { "en": "Type:", "it": "Tipo:" },
+				"label_assigned_to": { "en": "Assigned To:", "it": "Assegnato a:" },
+				"label_author": { "en": "Author:", "it": "Autore:" },
+				"label_status": { "en": "Status:", "it": "Stato:" },
+				"label_category": { "en": "Category:", "it": "Categoria:" },
+				"label_tags": { "en": "Tags:", "it": "Tag:" },
+				"label_date_range": { "en": "Date Range:", "it": "Intervallo date:" },
+				"label_sort_results": { "en": "Sort Results:", "it": "Ordina risultati:" },
+				"label_preset_name": { "en": "Preset Name:", "it": "Nome preset:" },
+				"label_custom_icon": { "en": "Custom Icon:", "it": "Icona personalizzata:" },
+				"label_assignees": { "en": "Assignees:", "it": "Assegnatari:" },
+				"label_due": { "en": "Due Date:", "it": "Scadenza:" },
+				"label_cc": { "en": "Cc:", "it": "Cc:" },
+				"label_notify": { "en": "Notify:", "it": "Notifica:" },
+				"label_subject": { "en": "Subject:", "it": "Oggetto:" },
+				"label_body": { "en": "Body:", "it": "Corpo:" },
+				"label_edit_comment": { "en": "Edit Comment:", "it": "Modifica commento:" },
+				"label_add_comment": { "en": "Add Comment:", "it": "Aggiungi commento:" },
+				"progress_bulk_delete": { "en": "Starting Bulk Delete...", "it": "Avvio eliminazione massiva..." },
+				"msg_bulk_delete_started": { "en": "Your bulk delete job was started in the background. You can monitor its progress on the Dashboard.", "it": "Il job di eliminazione massiva e' stato avviato in background. Puoi monitorarne il progresso sulla Dashboard." },
+				"progress_creating_ticket": { "en": "Creating Ticket...", "it": "Creazione ticket in corso..." },
+				"msg_ticket_created": { "en": "The new ticket was created successfully.", "it": "Il nuovo ticket e' stato creato con successo." },
+				"progress_deleting_ticket": { "en": "Deleting Ticket...", "it": "Eliminazione ticket in corso..." },
+				"msg_ticket_deleted": { "en": "Ticket #{num} was deleted successfully.", "it": "Ticket #{num} eliminato con successo." },
+				"msg_ticket_updated": { "en": "Ticket updated successfully.", "it": "Ticket aggiornato con successo." },
+				"error_close_editor": { "en": "Please close the current text editor before attaching files.", "it": "Chiudi l'editor di testo corrente prima di allegare file." },
+				"msg_event_added": { "en": "Ticket event added successfully.", "it": "Evento ticket aggiunto con successo." },
+				"msg_event_updated": { "en": "Ticket event updated successfully.", "it": "Evento ticket aggiornato con successo." },
+				"confirm_run_event_title": { "en": "Run Event", "it": "Esegui evento" },
+				"confirm_run_event_btn": { "en": "Run Now", "it": "Esegui ora" },
+				"progress_launching_job": { "en": "Launching Job...", "it": "Avvio job in corso..." },
+				"msg_job_launched": { "en": "Job launched successfully.", "it": "Job avviato con successo." },
+				"msg_event_removed": { "en": "Ticket event removed successfully.", "it": "Evento ticket rimosso con successo." },
+				"error_ticket_not_found": { "en": "Ticket not found (perhaps it was deleted)", "it": "Ticket non trovato (potrebbe essere stato eliminato)" },
+				"error_default_preset": { "en": "Sorry, you cannot delete the default ticket search preset.", "it": "Non e' possibile eliminare il preset di ricerca ticket predefinito." }
+			},
+			"Events": {
+				"label_status": { "en": "Status:", "it": "Stato:" },
+				"label_category": { "en": "Category:", "it": "Categoria:" },
+				"label_target": { "en": "Target:", "it": "Target:" },
+				"label_plugin": { "en": "Plugin:", "it": "Plugin:" },
+				"label_tags": { "en": "Tags:", "it": "Tag:" },
+				"label_trigger": { "en": "Trigger:", "it": "Trigger:" },
+				"label_action": { "en": "Action:", "it": "Azione:" },
+				"label_user": { "en": "User:", "it": "Utente:" },
+				"label_event": { "en": "Event:", "it": "Evento:" },
+				"window_title_revision_history": { "en": "Event Revision History", "it": "Cronologia revisioni eventi" },
+				"window_title_new": { "en": "New Event", "it": "Nuovo evento" },
+				"window_title_edit": { "en": "Editing Event \"{title}\"", "it": "Modifica evento \"{title}\"" },
+				"label_event_id": { "en": "Event ID:", "it": "ID evento:" },
+				"label_event_title": { "en": "Event Title:", "it": "Titolo evento:" },
+				"label_event_enabled": { "en": "Event Enabled", "it": "Evento abilitato" },
+				"label_custom_icon": { "en": "Custom Icon:", "it": "Icona personalizzata:" },
+				"label_expression": { "en": "Expression:", "it": "Espressione:" },
+				"label_dependencies": { "en": "Dependencies:", "it": "Dipendenze:" },
+				"label_export_view": { "en": "Export View:", "it": "Visualizza esportazione:" },
+				"label_actions": { "en": "Actions:", "it": "Azioni:" },
+				"label_enable_actions": { "en": "Enable all actions", "it": "Abilita tutte le azioni" },
+				"label_limits": { "en": "Limits:", "it": "Limiti:" },
+				"label_enable_limits": { "en": "Enable all limits", "it": "Abilita tutti i limiti" },
+				"label_input_data": { "en": "Input Data:", "it": "Dati di input:" },
+				"label_input_files": { "en": "Input Files:", "it": "File di input:" },
+				"label_user_params": { "en": "User Params:", "it": "Parametri utente:" }
+			},
+			"Servers": {
+				"window_title_list": { "en": "Servers", "it": "Server" },
+				"window_title_search": { "en": "Server Search", "it": "Ricerca server" },
+				"window_title_view": { "en": "Viewing Server: {title}", "it": "Visualizzazione server: {title}" }
+			},
+			"ServerHist": {
+				"window_title": { "en": "Historical Server View: {title}", "it": "Vista storica server: {title}" }
+			},
+			"GroupHist": {
+				"window_title": { "en": "Historical Group View: {title}", "it": "Vista storica gruppo: {title}" }
+			},
+			"Docs": {
+				"window_title": { "en": "Documentation", "it": "Documentazione" },
+				"window_title_support": { "en": "Support", "it": "Supporto" },
+				"window_title_page": { "en": "{title} | Documentation", "it": "{title} | Documentazione" },
+				"msg_code_copied": { "en": "Code snippet copied to your clipboard.", "it": "Frammento di codice copiato negli appunti." }
+			},
+			"Magic": {
+				"error_only_1_file": { "en": "Only 1 file is allowed.", "it": "E' consentito solo 1 file." },
+				"error_only_n_files": { "en": "Only {n} files are allowed.", "it": "Sono consentiti solo {n} file." },
+				"error_max_size": { "en": "Your files exceed the maximum allowed size of {size}.", "it": "I file superano la dimensione massima consentita di {size}." },
+				"error_upload_json": { "en": "Upload Failed: JSON Parse Error: {err}", "it": "Caricamento fallito: errore JSON: {err}" },
+				"progress_starting_job": { "en": "Starting Job...", "it": "Avvio job..." },
+				"dialog_output_files": { "en": "Job Output Files", "it": "File di output del job" },
+				"dialog_output_data": { "en": "Job Output Data", "it": "Dati di output del job" },
+				"label_input_files": { "en": "Input Files:", "it": "File di input:" },
+				"label_params": { "en": "Params:", "it": "Parametri:" }
+			},
+			"Base": {
+				"msg_id_copied": { "en": "The ID was copied to your clipboard.", "it": "L'ID e' stato copiato negli appunti." },
+				"label_start_date": { "en": "Start Date:", "it": "Data inizio:" },
+				"label_end_date": { "en": "End Date:", "it": "Data fine:" },
+				"error_valid_start_date": { "en": "Please enter a valid start date.", "it": "Inserire una data di inizio valida." },
+				"error_valid_end_date": { "en": "Please enter a valid end date.", "it": "Inserire una data di fine valida." },
+				"error_invalid_date_range": { "en": "Invalid date range. Please try again.", "it": "Intervallo di date non valido. Riprovare." },
+				"msg_param_copied": { "en": "Parameter value copied to your clipboard.", "it": "Il valore del parametro e' stato copiato negli appunti." },
+				"msg_markdown_copied": { "en": "The markdown was copied to your clipboard.", "it": "Il markdown e' stato copiato negli appunti." },
+				"msg_data_copied": { "en": "The data was copied to your clipboard.", "it": "I dati sono stati copiati negli appunti." }
+			},
+			"admin_Conductors": {
+				"window_title": { "en": "Conductor Servers", "it": "Server conductor" },
+				"msg_command_sent": { "en": "The request was sent successfully to the target server.", "it": "La richiesta e' stata inviata con successo al server di destinazione." }
+			},
+			"admin_LogViewer": {
+				"window_title": { "en": "Log Viewer", "it": "Visualizzatore Log" },
+				"error_valid_date": { "en": "Please enter a valid date.", "it": "Inserisci una data valida." },
+				"error_no_rows": { "en": "No rows found to export.", "it": "Nessuna riga trovata da esportare." },
+				"btn_export_now": { "en": "Export Now", "it": "Esporta Ora" },
+				"error_select_columns": { "en": "Please select at least one log column to export.", "it": "Seleziona almeno una colonna di log da esportare." }
+			},
+			"admin_Buckets": {
+				"window_title": { "en": "Storage Buckets", "it": "Bucket di archiviazione" },
+				"window_title_history": { "en": "Bucket Revision History", "it": "Cronologia revisioni bucket" },
+				"window_title_new": { "en": "New Bucket", "it": "Nuovo bucket" },
+				"window_title_edit": { "en": "Editing Bucket \"{title}\"", "it": "Modifica bucket \"{title}\"" }
+			},
+			"admin_Categories": {
+				"window_title": { "en": "Event Categories", "it": "Categorie evento" },
+				"window_title_history": { "en": "Category Revision History", "it": "Cronologia revisioni categoria" },
+				"window_title_new": { "en": "New Category", "it": "Nuova categoria evento" },
+				"window_title_edit": { "en": "Editing Category \"{title}\"", "it": "Modifica categoria \"{title}\"" }
+			},
+			"admin_WebHooks": {
+				"window_title_history": { "en": "Web Hook History", "it": "Cronologia Web Hook" },
+				"window_title_new": { "en": "New Web Hook", "it": "Nuovo Web Hook" },
+				"window_title_edit": { "en": "Editing Web Hook \"{title}\"", "it": "Modifica Web Hook \"{title}\"" }
+			},
+			"admin_APIKeys": {
+				"window_title_new": { "en": "New API Key", "it": "Nuova API Key" },
+				"window_title_edit": { "en": "Editing API Key \"{title}\"", "it": "Modifica chiave API \"{title}\"" }
+			},
+			"admin_Secrets": {
+				"window_title": { "en": "Secret Management", "it": "Gestione secret" },
+				"window_title_history": { "en": "Secret Revision History", "it": "Cronologia revisioni secret" },
+				"window_title_new": { "en": "New Secret Vault", "it": "Nuovo vault segreti" },
+				"window_title_edit": { "en": "Editing Secret Vault \"{title}\"", "it": "Modifica vault segreti \"{title}\"" }
+			},
+			"admin_System": {
+				"window_title": { "en": "System Status & Maintenance", "it": "Stato del sistema e manutenzione" }
+			},
+			"admin_AlertSetup": {
+				"window_title": { "en": "Alert Setup", "it": "Configurazione alert" },
+				"window_title_history": { "en": "Alert Revision History", "it": "Cronologia revisioni alert" },
+				"window_title_new": { "en": "New Alert Definition", "it": "Nuova definizione alert" },
+				"window_title_edit": { "en": "Editing Alert \"{title}\"", "it": "Modifica alert \"{title}\"" }
+			},
+			"admin_Monitors": {
+				"window_title_history": { "en": "Monitor Revision History", "it": "Cronologia revisioni monitor" },
+				"window_title_new": { "en": "New Monitor", "it": "Nuovo monitor" },
+				"window_title_edit": { "en": "Editing Monitor \"{title}\"", "it": "Modifica monitor \"{title}\"" }
+			},
+			"admin_Groups": {
+				"window_title": { "en": "Server Groups", "it": "Gruppi server" },
+				"window_title_history": { "en": "Group Revision History", "it": "Cronologia revisioni gruppo" },
+				"window_title_new": { "en": "New Group", "it": "Nuovo gruppo" },
+				"window_title_edit": { "en": "Editing Group \"{title}\"", "it": "Modifica gruppo \"{title}\"" },
+				"window_title_view": { "en": "Viewing Group \"{title}\"", "it": "Visualizzazione gruppo \"{title}\"" }
+			},
+			"admin_Channels": {
+				"window_title": { "en": "Notification Channels", "it": "Canali notifica" },
+				"window_title_history": { "en": "Channel Revision History", "it": "Cronologia revisioni canale" },
+				"window_title_new": { "en": "New Channel", "it": "Nuovo canale notifica" },
+				"window_title_edit": { "en": "Editing Channel \"{title}\"", "it": "Modifica canale \"{title}\"" }
+			},
+			"admin_Plugins": {
+				"window_title_history": { "en": "Plugin Revision History", "it": "Cronologia revisioni Plugin" },
+				"window_title_new": { "en": "New Plugin", "it": "Nuovo Plugin" },
+				"window_title_edit": { "en": "Editing Plugin \"{title}\"", "it": "Modifica Plugin \"{title}\"" }
+			},
+			"admin_Users": {
+				"window_title": { "en": "Users", "it": "Utenti" },
+				"window_title_new": { "en": "New User", "it": "Nuovo utente" },
+				"window_title_edit": { "en": "Editing User \"{username}\"", "it": "Modifica utente \"{username}\"" }
+			},
+			"admin_Roles": {
+				"window_title": { "en": "User Roles", "it": "Ruoli utente" },
+				"window_title_new": { "en": "New User Role", "it": "Nuovo ruolo utente" },
+				"window_title_edit": { "en": "Editing User Role \"{title}\"", "it": "Modifica ruolo utente \"{title}\"" }
+			},
+			"user_MyAccount": {
+				"window_title": { "en": "My Account", "it": "Il mio account" }
+			},
+			"user_MySecurity": {
+				"window_title": { "en": "User Security Log", "it": "Registro sicurezza utente" }
+			},
+			"user_MySettings": {
+				"window_title": { "en": "Preferences", "it": "Preferenze" }
+			}
+		},
+		"ui_json": {
+			"privilege_list": {
+				"admin": { "en": "Administrator", "it": "Amministratore" },
+				"create_alerts": { "en": "Create Alerts", "it": "Crea alert" },
+				"edit_alerts": { "en": "Edit Alerts", "it": "Modifica alert" },
+				"delete_alerts": { "en": "Delete Alerts", "it": "Elimina alert" },
+				"create_buckets": { "en": "Create Buckets", "it": "Crea bucket" },
+				"edit_buckets": { "en": "Edit Buckets", "it": "Modifica bucket" },
+				"delete_buckets": { "en": "Delete Buckets", "it": "Elimina bucket" },
+				"create_categories": { "en": "Create Categories", "it": "Crea categorie" },
+				"edit_categories": { "en": "Edit Categories", "it": "Modifica categorie" },
+				"delete_categories": { "en": "Delete Categories", "it": "Elimina categorie" },
+				"create_channels": { "en": "Create Channels", "it": "Crea canali" },
+				"edit_channels": { "en": "Edit Channels", "it": "Modifica canali" },
+				"delete_channels": { "en": "Delete Channels", "it": "Elimina canali" },
+				"create_events": { "en": "Create Events", "it": "Crea eventi" },
+				"edit_events": { "en": "Edit Events", "it": "Modifica eventi" },
+				"delete_events": { "en": "Delete Events", "it": "Elimina eventi" },
+				"create_groups": { "en": "Create Groups", "it": "Crea gruppi" },
+				"edit_groups": { "en": "Edit Groups", "it": "Modifica gruppi" },
+				"delete_groups": { "en": "Delete Groups", "it": "Elimina gruppi" },
+				"run_jobs": { "en": "Run Jobs", "it": "Esegui job" },
+				"abort_jobs": { "en": "Abort Jobs", "it": "Interrompi job" },
+				"delete_jobs": { "en": "Delete Jobs", "it": "Elimina job" },
+				"tag_jobs": { "en": "Tag Jobs", "it": "Tag job" },
+				"comment_jobs": { "en": "Comment Jobs", "it": "Commenti job" },
+				"create_monitors": { "en": "Create Monitors", "it": "Crea monitor" },
+				"edit_monitors": { "en": "Edit Monitors", "it": "Modifica monitor" },
+				"delete_monitors": { "en": "Delete Monitors", "it": "Elimina monitor" },
+				"create_plugins": { "en": "Create Plugins", "it": "Crea plugin" },
+				"edit_plugins": { "en": "Edit Plugins", "it": "Modifica plugin" },
+				"delete_plugins": { "en": "Delete Plugins", "it": "Elimina plugin" },
+				"create_roles": { "en": "Create Roles", "it": "Crea ruoli" },
+				"edit_roles": { "en": "Edit Roles", "it": "Modifica ruoli" },
+				"delete_roles": { "en": "Delete Roles", "it": "Elimina ruoli" },
+				"create_tags": { "en": "Create Tags", "it": "Crea tag" },
+				"edit_tags": { "en": "Edit Tags", "it": "Modifica tag" },
+				"delete_tags": { "en": "Delete Tags", "it": "Elimina tag" },
+				"create_tickets": { "en": "Create Tickets", "it": "Crea ticket" },
+				"edit_tickets": { "en": "Edit Tickets", "it": "Modifica ticket" },
+				"delete_tickets": { "en": "Delete Tickets", "it": "Elimina ticket" },
+				"create_web_hooks": { "en": "Create Webhooks", "it": "Crea webhook" },
+				"edit_web_hooks": { "en": "Edit Webhooks", "it": "Modifica webhook" },
+				"delete_web_hooks": { "en": "Delete Webhooks", "it": "Elimina webhook" },
+				"create_snapshots": { "en": "Create Snapshots", "it": "Crea snapshot" },
+				"delete_snapshots": { "en": "Delete Snapshots", "it": "Elimina snapshot" },
+				"add_servers": { "en": "Add Servers", "it": "Aggiungi server" },
+				"update_servers": { "en": "Update Servers", "it": "Aggiorna server" },
+				"send_emails": { "en": "Send Emails", "it": "Invia email" },
+				"bulk_export": { "en": "Bulk Export", "it": "Esportazione massiva" }
+			},
+			"list_list": {
+				"alerts": { "en": "Alerts", "it": "Alert" },
+				"api_keys": { "en": "API Keys", "it": "Chiavi API" },
+				"buckets": { "en": "Buckets", "it": "Bucket" },
+				"categories": { "en": "Categories", "it": "Categorie" },
+				"channels": { "en": "Channels", "it": "Canali" },
+				"events": { "en": "Events", "it": "Eventi" },
+				"groups": { "en": "Groups", "it": "Gruppi" },
+				"monitors": { "en": "Monitors", "it": "Monitor" },
+				"plugins": { "en": "Plugins", "it": "Plugin" },
+				"secrets": { "en": "Secrets", "it": "Segreti" },
+				"tags": { "en": "Tags", "it": "Tag" },
+				"users": { "en": "Users", "it": "Utenti" },
+				"roles": { "en": "Roles", "it": "Ruoli" },
+				"web_hooks": { "en": "Webhooks", "it": "Webhook" }
+			},
+			"database_list": {
+				"jobs": { "en": "Jobs", "it": "Job" },
+				"servers": { "en": "Servers", "it": "Server" },
+				"snapshots": { "en": "Snapshots", "it": "Snapshot" },
+				"activity": { "en": "Activity", "it": "Attivita'" },
+				"tickets": { "en": "Tickets", "it": "Ticket" }
+			},
+			"extra_list": {
+				"job_files": { "en": "Job Files", "it": "File job" },
+				"job_logs": { "en": "Job Logs", "it": "Log job" },
+				"bucket_files": { "en": "Bucket Files", "it": "File bucket" },
+				"ticket_files": { "en": "Ticket Files", "it": "File ticket" },
+				"monitor_data": { "en": "Monitor History", "it": "Storico monitor" },
+				"stat_data": { "en": "Stat History", "it": "Storico statistiche" },
+				"user_avatars": { "en": "User Avatars", "it": "Avatar utenti" }
+			},
+			"data_types": {
+				"api_key": { "en": "API key", "it": "chiave API" },
+				"category": { "en": "category", "it": "categoria" },
+				"channel": { "en": "channel", "it": "canale" },
+				"event": { "en": "event", "it": "evento" },
+				"group": { "en": "group", "it": "gruppo" },
+				"plugin": { "en": "plugin", "it": "plugin" },
+				"secret": { "en": "secret", "it": "segreto" },
+				"user": { "en": "user", "it": "utente" },
+				"role": { "en": "role", "it": "ruolo" },
+				"web_hook": { "en": "webhook", "it": "webhook" }
+			},
+			"activity_types": {
+				"apikey": { "en": "API Key", "it": "Chiave API" },
+				"user": { "en": "User", "it": "Utente" },
+				"role": { "en": "Role", "it": "Ruolo" },
+				"error": { "en": "Error", "it": "Errore" },
+				"warning": { "en": "Warning", "it": "Avviso" },
+				"critical": { "en": "Critical", "it": "Critico" },
+				"group": { "en": "Group", "it": "Gruppo" },
+				"server": { "en": "Server", "it": "Server" },
+				"conductor": { "en": "Conductor", "it": "Conductor" },
+				"category": { "en": "Category", "it": "Categoria" },
+				"event": { "en": "Event", "it": "Evento" },
+				"workflow": { "en": "Workflow", "it": "Workflow" },
+				"channel": { "en": "Channel", "it": "Canale" },
+				"webhook": { "en": "Webhook", "it": "Webhook" },
+				"bucket": { "en": "Bucket", "it": "Bucket" },
+				"secret": { "en": "Secret", "it": "Segreto" },
+				"ticket": { "en": "Ticket", "it": "Ticket" },
+				"queue": { "en": "Queue", "it": "Coda" },
+				"state": { "en": "State", "it": "Stato" },
+				"system": { "en": "System", "it": "Sistema" },
+				"config": { "en": "Configuration", "it": "Configurazione" }
+			},
+			"buttons": {
+				"accept": { "en": "Accept", "it": "Accetta" },
+				"cancel": { "en": "Cancel", "it": "Annulla" },
+				"close": { "en": "Close", "it": "Chiudi" },
+				"delete": { "en": "Delete...", "it": "Elimina..." },
+				"clone": { "en": "Clone...", "it": "Clona..." },
+				"export": { "en": "Export...", "it": "Esporta..." },
+				"history": { "en": "History...", "it": "Cronologia..." },
+				"save_changes": { "en": "Save Changes", "it": "Salva modifiche" },
+				"retry": { "en": "Retry", "it": "Riprova" },
+				"import": { "en": "Import...", "it": "Importa..." },
+				"import_confirm": { "en": "Import", "it": "Importa" }
+			},
+			"titles": {
+				"new_workflow": { "en": "New Workflow", "it": "Nuovo workflow" },
+				"edit_workflow": { "en": "Edit Workflow \"{title}\"", "it": "Modifica workflow \"{title}\"" },
+				"edit_workflow_details": { "en": "Edit Workflow Details", "it": "Modifica dettagli workflow" },
+				"test_workflow": { "en": "Test Workflow", "it": "Test workflow" },
+				"workflow_editor": { "en": "Workflow Editor", "it": "Editor workflow" }
+			},
+			"tooltips": {
+				"copy_id": { "en": "Copy ID to clipboard", "it": "Copia ID negli appunti" }
+			},
+			"date_range_menu": {
+				"all_dates": { "en": "All Dates", "it": "Tutte le date" },
+				"this_hour": { "en": "This Hour", "it": "Quest'ora" },
+				"last_hour": { "en": "Last Hour", "it": "Ultima ora" },
+				"today": { "en": "Today", "it": "Oggi" },
+				"yesterday": { "en": "Yesterday", "it": "Ieri" },
+				"this_month": { "en": "This Month", "it": "Questo mese" },
+				"last_month": { "en": "Last Month", "it": "Mese scorso" },
+				"this_year": { "en": "This Year", "it": "Quest'anno" },
+				"last_year": { "en": "Last Year", "it": "Anno scorso" },
+				"older": { "en": "Older", "it": "Piu' vecchi" }
+			},
+			"event_trigger_types": {
+				"custom": { "en": "Custom", "it": "Personalizzato" },
+				"yearly": { "en": "Yearly", "it": "Annuale" },
+				"monthly": { "en": "Monthly", "it": "Mensile" },
+				"weekly": { "en": "Weekly", "it": "Settimanale" },
+				"daily": { "en": "Daily", "it": "Giornaliero" },
+				"hourly": { "en": "Hourly", "it": "Ogni ora" },
+				"interval": { "en": "Interval", "it": "Intervallo" },
+				"single": { "en": "Single Run", "it": "Singola esecuzione" },
+				"manual": { "en": "Manual Run", "it": "Esecuzione manuale" },
+				"magic": { "en": "Magic Link", "it": "Link magico" },
+				"keyboard": { "en": "Keyboard", "it": "Tastiera" },
+				"startup": { "en": "Startup", "it": "Avvio" },
+				"catchup": { "en": "Catchup", "it": "Recupero" },
+				"nth": { "en": "Every Nth", "it": "Ogni N-esimo" },
+				"range": { "en": "Date Range", "it": "Intervallo date" },
+				"delay": { "en": "Delay", "it": "Ritardo" },
+				"precision": { "en": "Precision", "it": "Precisione" },
+				"quiet": { "en": "Quiet", "it": "Silenzioso" }
+			},
+			"event_target_algo": {
+				"random": { "en": "Random", "it": "Casuale" },
+				"round_robin": { "en": "Round Robin", "it": "Round robin" },
+				"prefer_first": { "en": "Prefer First (alphabetically)", "it": "Preferisci primo (alfabeticamente)" },
+				"prefer_last": { "en": "Prefer Last (alphabetically)", "it": "Preferisci ultimo (alfabeticamente)" },
+				"least_cpu": { "en": "Least CPU Usage", "it": "Minor uso CPU" },
+				"least_mem": { "en": "Least Memory Usage", "it": "Minor uso memoria" }
+			},
+			"action_conditions": {
+				"start": { "en": "On Start", "it": "All'avvio" },
+				"complete": { "en": "On Completion", "it": "Al completamento" },
+				"continue": { "en": "On Continue", "it": "Alla continuazione" },
+				"success": { "en": "On Success", "it": "In caso di successo" },
+				"error": { "en": "On Error", "it": "In caso di errore" },
+				"user": { "en": "On Custom Error", "it": "In caso di errore personalizzato" },
+				"warning": { "en": "On Warning", "it": "In caso di avviso" },
+				"critical": { "en": "On Critical Error", "it": "In caso di errore critico" },
+				"abort": { "en": "On Abort", "it": "In caso di interruzione" }
+			},
+			"action_types": {
+				"email": { "en": "Send Email", "it": "Invia email" },
+				"web_hook": { "en": "Webhook", "it": "Webhook" },
+				"run_event": { "en": "Run Event", "it": "Esegui evento" },
+				"channel": { "en": "Channel Notification", "it": "Notifica canale" },
+				"snapshot": { "en": "Take Snapshot", "it": "Scatta snapshot" },
+				"store": { "en": "Store in Bucket", "it": "Salva in bucket" },
+				"fetch": { "en": "Fetch from Bucket", "it": "Recupera da bucket" },
+				"ticket": { "en": "Create Ticket", "it": "Crea ticket" },
+				"suspend": { "en": "Suspend Job", "it": "Sospendi job" },
+				"tag": { "en": "Apply Tag", "it": "Applica tag" },
+				"disable": { "en": "Disable Event", "it": "Disabilita evento" },
+				"delete": { "en": "Delete Event", "it": "Elimina evento" }
+			},
+			"limit_types": {
+				"time": { "en": "Maximum Run Time", "it": "Tempo massimo di esecuzione" },
+				"job": { "en": "Maximum Concurrent Jobs", "it": "Job concorrenti massimi" },
+				"log": { "en": "Maximum Output Size", "it": "Dimensione output massima" },
+				"mem": { "en": "Maximum Memory Limit", "it": "Limite memoria massimo" },
+				"cpu": { "en": "Maximum CPU % Limit", "it": "Limite % CPU massimo" },
+				"retry": { "en": "Maximum Retry Limit", "it": "Limite tentativi massimo" },
+				"queue": { "en": "Maximum Queue Limit", "it": "Limite coda massimo" },
+				"file": { "en": "Maximum File Limit", "it": "Limite file massimo" },
+				"day": { "en": "Maximum Daily Limit", "it": "Limite giornaliero massimo" }
+			},
+			"ticket_types": {
+				"issue": { "en": "Issue", "it": "Problema" },
+				"feature": { "en": "Feature", "it": "Funzionalita'" },
+				"release": { "en": "Release", "it": "Rilascio" },
+				"change": { "en": "Change", "it": "Modifica" },
+				"maintenance": { "en": "Maintenance", "it": "Manutenzione" },
+				"question": { "en": "Question", "it": "Domanda" },
+				"other": { "en": "Other", "it": "Altro" }
+			},
+			"ticket_statuses": {
+				"draft": { "en": "Draft", "it": "Bozza" },
+				"open": { "en": "Open", "it": "Aperto" },
+				"closed": { "en": "Closed", "it": "Chiuso" }
+			},
+			"control_types": {
+				"text": { "en": "Text Field", "it": "Campo di testo" },
+				"textarea": { "en": "Text Area", "it": "Area di testo" },
+				"code": { "en": "Code Editor", "it": "Editor di codice" },
+				"json": { "en": "JSON Editor", "it": "Editor JSON" },
+				"checkbox": { "en": "Checkbox", "it": "Casella di spunta" },
+				"select": { "en": "Menu", "it": "Menu" },
+				"bucket": { "en": "Bucket Menu", "it": "Menu bucket" },
+				"hidden": { "en": "Hidden", "it": "Nascosto" },
+				"toolset": { "en": "Toolset", "it": "Set di strumenti" }
+			},
+			"text_field_variants": {
+				"color": { "en": "Color", "it": "Colore" },
+				"date": { "en": "Date", "it": "Data" },
+				"datetime_local": { "en": "Date / Time", "it": "Data / Ora" },
+				"email": { "en": "Email Address", "it": "Indirizzo email" },
+				"number": { "en": "Number", "it": "Numero" },
+				"text": { "en": "Plain Text", "it": "Testo semplice" },
+				"time": { "en": "Time", "it": "Ora" },
+				"tel": { "en": "Phone Number", "it": "Numero di telefono" }
+			},
+			"chart_flatten_menu": {
+				"multi_layer": { "en": "Multi-Layer", "it": "Multi-livello" },
+				"total": { "en": "Total", "it": "Totale" },
+				"average": { "en": "Average", "it": "Media" },
+				"minimum": { "en": "Minimum", "it": "Minimo" },
+				"maximum": { "en": "Maximum", "it": "Massimo" }
+			},
+			"workflow_node_types": {
+				"event": { "en": "Event", "it": "Evento" },
+				"job": { "en": "Job", "it": "Job" },
+				"limit": { "en": "Limit", "it": "Limite" },
+				"trigger": { "en": "Trigger", "it": "Trigger" },
+				"action": { "en": "Action", "it": "Azione" },
+				"controller": { "en": "Controller", "it": "Controller" },
+				"note": { "en": "Note", "it": "Nota" }
+			},
+			"workflow_controller_types": {
+				"multiplex": { "en": "Multiplex", "it": "Multiplex" },
+				"wait": { "en": "Wait", "it": "Attesa" },
+				"repeat": { "en": "Repeat", "it": "Ripetizione" },
+				"split": { "en": "Split", "it": "Divisione" },
+				"join": { "en": "Join", "it": "Unione" },
+				"decision": { "en": "Decision", "it": "Decisione" }
+			},
+			"alert_conditions": {
+				"alert_new": { "en": "Alert Triggered", "it": "Alert scattato" },
+				"alert_cleared": { "en": "Alert Cleared", "it": "Alert risolto" }
+			},
+			"snapshot_sources": {
+				"alert": { "en": "Alert", "it": "Alert" },
+				"user": { "en": "User", "it": "Utente" },
+				"watch": { "en": "Watch", "it": "Watch" },
+				"job": { "en": "Job", "it": "Job" }
+			},
+			"nav": {
+				"event_list": { "en": "Events", "it": "Eventi" },
+				"workflow_list": { "en": "Workflows", "it": "Workflow" },
+				"new_workflow": { "en": "New Workflow", "it": "Nuovo workflow" },
+				"edit_workflow": { "en": "Edit Workflow", "it": "Modifica workflow" },
+				"ticket_search": { "en": "Tickets", "it": "Ticket" },
+				"new_ticket": { "en": "New Ticket", "it": "Nuovo ticket" },
+				"edit_ticket": { "en": "Edit Ticket", "it": "Modifica ticket" }
+			},
+			"links": {
+				"back_to_events": { "en": "Back to Event List", "it": "Torna alla lista eventi" },
+				"back_to_workflow": { "en": "Back to Workflow", "it": "Torna al workflow" }
+			},
+			"hot_keys": {
+				"search_prev": { "en": "Previous search page", "it": "Pagina di ricerca precedente" },
+				"search_next": { "en": "Next search page", "it": "Pagina di ricerca successiva" },
+				"create_new": { "en": "Create New", "it": "Crea nuovo" },
+				"save_changes": { "en": "Save Changes", "it": "Salva modifiche" },
+				"close_editor": { "en": "Close Editor", "it": "Chiudi editor" },
+				"scroll_to_section": { "en": "Scroll to section", "it": "Scorri alla sezione" },
+				"focus_search": { "en": "Focus search field", "it": "Focus campo di ricerca" },
+				"edit_event": { "en": "Edit event or workflow", "it": "Modifica evento o workflow" },
+				"run_event": { "en": "Run current event", "it": "Esegui evento corrente" },
+				"cancel_solder": { "en": "Cancel Solder", "it": "Annulla saldatura" },
+				"select_all": { "en": "Select All", "it": "Seleziona tutto" },
+				"deselect_all": { "en": "Deselect All", "it": "Deseleziona tutto" },
+				"delete_selection": { "en": "Delete Selection", "it": "Rimuovi selezione" },
+				"detach_selection": { "en": "Detach Selection", "it": "Scollega selezione" },
+				"duplicate_selection": { "en": "Duplicate Selection", "it": "Duplica selezione" },
+				"undo": { "en": "Undo", "it": "Annulla" },
+				"redo": { "en": "Redo", "it": "Ripeti" },
+				"zoom_in": { "en": "Zoom In", "it": "Aumenta zoom" },
+				"zoom_out": { "en": "Zoom Out", "it": "Riduci zoom" },
+				"edit_selection": { "en": "Edit Selection", "it": "Modifica selezione" },
+				"test_selection": { "en": "Test Selection", "it": "Testa selezione" },
+				"nudge_left": { "en": "Nudge selection left", "it": "Sposta selezione a sinistra" },
+				"nudge_right": { "en": "Nudge selection right", "it": "Sposta selezione a destra" },
+				"nudge_up": { "en": "Nudge selection up", "it": "Sposta selezione in alto" },
+				"nudge_down": { "en": "Nudge selection down", "it": "Sposta selezione in basso" },
+				"add_new_node": { "en": "Add new node", "it": "Aggiungi nuovo nodo" },
+				"draw_tool": { "en": "Select draw tool", "it": "Seleziona strumento disegno" },
+				"move_tool": { "en": "Select move tool", "it": "Seleziona strumento spostamento" },
+				"run_job_again": { "en": "Run job again", "it": "Esegui job di nuovo" },
+				"delete_job": { "en": "Delete job", "it": "Elimina job" },
+				"prev_slide": { "en": "Previous media slide", "it": "Slide multimediale precedente" },
+				"next_slide": { "en": "Next media slide", "it": "Slide multimediale successiva" },
+				"edit_server": { "en": "Edit server", "it": "Modifica server" },
+				"historical_view": { "en": "Historical view", "it": "Vista storica" },
+				"take_snapshot": { "en": "Take Snapshot", "it": "Scatta snapshot" },
+				"add_watch_server": { "en": "Add server watch", "it": "Aggiungi watch server" },
+				"add_new_server": { "en": "Add new server", "it": "Aggiungi nuovo server" },
+				"prev_time_range": { "en": "Previous time range", "it": "Intervallo temporale precedente" },
+				"next_time_range": { "en": "Next time range", "it": "Intervallo temporale successivo" },
+				"edit_group": { "en": "Edit group", "it": "Modifica gruppo" },
+				"add_watch_group": { "en": "Add group watch", "it": "Aggiungi watch gruppo" },
+				"add_server_to_group": { "en": "Add server to group", "it": "Aggiungi server al gruppo" }
+			},
+			"ticket_changes": {
+				"subject": { "en": "subject changed to: [disp]", "it": "oggetto cambiato in: [disp]" },
+				"body": { "en": "body text changed.", "it": "testo del corpo cambiato." },
+				"status": { "en": "status changed to: [disp]", "it": "stato cambiato in: [disp]" },
+				"type": { "en": "type changed to: [disp]", "it": "tipo cambiato in: [disp]" },
+				"category": { "en": "category changed to: [disp]", "it": "categoria cambiata in: [disp]" },
+				"server": { "en": "server changed to: [disp]", "it": "server cambiato in: [disp]" },
+				"assignees": { "en": "assignees changed to: [disp]", "it": "assegnatari cambiati in: [disp]" },
+				"due": { "en": "due date changed to: [disp]", "it": "data di scadenza cambiata in: [disp]" },
+				"cc": { "en": "Cc list changed to: [disp]", "it": "lista Cc cambiata in: [disp]" },
+				"notify": { "en": "notify list changed to: [disp]", "it": "lista notifiche cambiata in: [disp]" },
+				"tags": { "en": "tags changed to: [disp]", "it": "tag cambiati in: [disp]" },
+				"created": { "en": "ticket created.", "it": "ticket creato." },
+				"delete": { "en": "comment deleted.", "it": "commento eliminato." }
+			},
+			"db_export_columns": {
+				"id_job": { "en": "Job ID", "it": "ID job" },
+				"event": { "en": "Event ID", "it": "ID evento" },
+				"category": { "en": "Category ID", "it": "ID categoria" },
+				"plugin": { "en": "Plugin ID", "it": "ID plugin" },
+				"server": { "en": "Server ID", "it": "ID server" },
+				"source": { "en": "Source", "it": "Origine" },
+				"code": { "en": "Code", "it": "Codice" },
+				"description": { "en": "Description", "it": "Descrizione" },
+				"started": { "en": "Started", "it": "Avviato" },
+				"completed": { "en": "Completed", "it": "Completato" },
+				"elapsed": { "en": "Elapsed", "it": "Tempo trascorso" },
+				"log_file_size": { "en": "Output Size", "it": "Dimensione output" },
+				"id_ticket": { "en": "Ticket ID", "it": "ID ticket" },
+				"num": { "en": "Ticket Number", "it": "Numero ticket" },
+				"type": { "en": "Type", "it": "Tipo" },
+				"status": { "en": "Status", "it": "Stato" },
+				"subject": { "en": "Subject", "it": "Oggetto" },
+				"assignees": { "en": "Assignees", "it": "Assegnatari" }
+			}
+		},
+		"Email": {
+			"job_fail": {
+				"subject": "{{config.client.name}} Job fallito: {{event.title}}",
+				"title": "Job fallito",
+				"button": "Visualizza dettagli",
+				"body": "Il seguente job di {{config.client.name}} e' fallito con codice: **{{job.code}}**"
+			},
+			"job_success": {
+				"subject": "{{config.client.name}} Job completato con successo: {{event.title}}",
+				"title": "Job completato",
+				"button": "Visualizza dettagli",
+				"body": "Il seguente job di {{config.client.name}} e' stato completato con successo."
+			},
+			"job_start": {
+				"subject": "{{config.client.name}} Job avviato: {{event.title}}",
+				"title": "Job avviato",
+				"button": "Visualizza dettagli",
+				"body": "Il seguente job di {{config.client.name}} e' stato avviato."
+			},
+			"job_progress": {
+				"subject": "{{config.client.name}} Job in corso: {{event.title}}",
+				"title": "Job in corso",
+				"button": "Visualizza dettagli",
+				"body": "Il seguente job di {{config.client.name}} e' in corso."
+			},
+			"job_suspended": {
+				"subject": "{{config.client.name}} Job sospeso: {{event.title}}",
+				"title": "Job sospeso",
+				"button": "Riprendi job",
+				"body": "Il seguente job di {{config.client.name}} e' **sospeso** e richiede un intervento manuale dell'utente."
+			},
+			"job_limited": {
+				"subject": "{{config.client.name}} Limite superato per job {{action.title}}: {{event.title}}",
+				"title": "Limite superato",
+				"button": "Visualizza dettagli",
+				"body": "Il seguente job di {{config.client.name}} ha superato uno o piu' limiti di risorse configurati."
+			},
+			"alert_new": {
+				"subject": "{{config.client.name}} Nuovo alert: {{nice_server}}: {{def.title}}",
+				"title": "Nuovo alert",
+				"button": "Visualizza alert",
+				"body": "Il seguente alert di {{config.client.name}} e' stato attivato: **{{def.title}}**"
+			},
+			"alert_cleared": {
+				"subject": "{{config.client.name}} Alert risolto: {{nice_server}}: {{def.title}}",
+				"title": "Alert risolto",
+				"button": "Visualizza alert",
+				"body": "Il seguente alert di {{config.client.name}} e' stato risolto: **{{def.title}}**"
+			},
+			"activity": {
+				"subject": "{{config.client.name}} Rapporto attivita': {{description}}",
+				"title": "Rapporto attivita'"
+			},
+			"changed_password": {
+				"subject": "La tua password di {{config.client.name}} e' stata modificata",
+				"title": "Password modificata"
+			},
+			"internal_job": {
+				"subject": "{{config.client.name}} Rapporto job interno: {{job.title}}",
+				"title": "Rapporto job interno"
+			},
+			"logout_all_sessions": {
+				"subject": "Sessioni {{config.client.name}} disconnesse",
+				"title": "Sessioni disconnesse"
+			},
+			"recover_password": {
+				"subject": "Hai dimenticato la password di {{config.client.name}}?",
+				"title": "Password dimenticata"
+			},
+			"welcome_new_user": {
+				"subject": "Benvenuto su {{config.client.name}}!",
+				"title": "Benvenuto!",
+				"button": "Accedi"
+			},
+			"ticket_new": {
+				"subject": "{{config.client.name}} Ticket #{{ticket.num}} creato: {{ticket.subject}}",
+				"title": "Nuovo ticket {{display.type}}",
+				"button": "Visualizza ticket"
+			},
+			"ticket_updated": {
+				"subject": "{{config.client.name}} Ticket #{{ticket.num}} aggiornato: {{ticket.subject}}",
+				"title": "Ticket {{display.type}} aggiornato",
+				"button": "Visualizza ticket"
+			},
+			"ticket_overdue": {
+				"subject": "{{config.client.name}} Ticket #{{ticket.num}} scaduto: {{ticket.subject}}",
+				"title": "Ticket scaduto",
+				"button": "Visualizza ticket"
+			}
+		},
+		"Messages": {
+			"messages.job_aborted": "La richiesta di interruzione del job e' stata inviata con successo.",
+			"messages.rollback_draft": "La revisione [event.revision] e' stata caricata come bozza. Clicca 'Salva modifiche' per completare il ripristino.",
+			"messages.draft_restored": "Le tue modifiche non salvate precedenti sono state ripristinate. Clicca il pulsante 'Annulla' per scartarle.",
+			"messages.wf_new_save": "Il nuovo workflow e' stato creato con successo.",
+			"messages.wf_edit_save": "Il workflow e' stato salvato con successo.",
+			"messages.wf_note_empty": "Modifica questo nodo per personalizzare il contenuto della nota.",
+			"messages.secret_decrypted": "Il vault dei segreti e' stato decifrato con successo per la modifica.",
+			"errors.api_error": "Errore API: [err.description]",
+			"errors.fe_ete_input": "JSON non valido: [err.message]",
+			"errors.fe_wfd_split": "Inserisci un percorso ai dati dell'array su cui vuoi fare lo split.",
+			"errors.fe_wfd_if": "Inserisci un'espressione da valutare.",
+			"errors.fe_ex_job": "(Nessun job trovato)",
+			"errors.ex_tree_none": "Nessun job precedente trovato.",
+			"errors.ex_tree_no_data": "Il job selezionato non ha prodotto dati di output o file.",
+			"errors.new_wf_no_cats": "Devi definire almeno una categoria per aggiungere workflow.",
+			"errors.new_wf_no_plugins": "Devi definire almeno un plugin per aggiungere workflow.",
+			"errors.new_wf_no_groups": "Devi definire almeno un gruppo server per aggiungere workflow.",
+			"errors.fe_wf_title": "Inserisci un titolo per il workflow.",
+			"progress.wf_new_save": "Creazione workflow...",
+			"progress.wf_edit_save": "Salvataggio workflow...",
+			"intros.wfd_exp_builder": "Questo ti permette di esplorare i dati di output dai job completati di recente, e selezionare un percorso chiave JSON specifico da usare per l'espressione del controller.",
+			"intros.wfd_data_importer": "Seleziona un job completato in precedenza per importarne i dati e/o i file.",
+			"intros.server_data_explorer": "Questo ti permette di esplorare i dati di monitoraggio dai tuoi server, e selezionare un percorso chiave JSON specifico da usare per la tua espressione.",
+			"intros.job_create_ticket": "Usa questo modulo per creare un nuovo ticket, che fara' riferimento al job corrente.",
+			"intros.job_add_to_ticket": "Allega il job corrente a un ticket esistente.",
+			"intros.alert_create_ticket": "Usa questo modulo per creare un nuovo ticket, che fara' riferimento all'alert corrente.",
+			"intros.alert_add_to_ticket": "Allega l'alert corrente a un ticket esistente.",
+			"menu_bits.generic_none": "(Nessuno)",
+			"menu_bits.generic_loading": "Caricamento..."
+		}
+	}
+}

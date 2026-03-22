@@ -1,0 +1,18 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: {{config.client.name}} Alert risolto: {{nice_server}}: {{def.title}} -->
+<!-- Title: Alert risolto -->
+<!-- Button: Visualizza alert | {{links.alert_url}} -->
+
+Il seguente alert di {{config.client.name}} è stato risolto: **{{def.title}}**
+
+- **Server:** {{nice_server}}
+- **Hostname:** {{params.hostname}}
+- **Indirizzo IP:** {{nice_ip}}
+- **Gruppi:** {{nice_groups}}
+- **Data/Ora:** {{date_time}}
+- **Espressione:** `{{def.expression}}`
+- **Durata:** {{nice_elapsed}}
+
+### Link:
+- [Dettaglio alert]({{links.alert_url}})
+- [Vista server live]({{links.server_url}})

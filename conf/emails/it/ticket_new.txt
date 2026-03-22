@@ -1,0 +1,22 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: {{config.client.name}} Ticket #{{ticket.num}} creato: {{ticket.subject}} -->
+<!-- Title: Nuovo ticket {{display.type}} -->
+<!-- Button: Visualizza ticket | {{links.ticket_url}} -->
+
+Il seguente ticket {{display.type}} di {{config.client.name}} è stato creato: **#{{ticket.num}}**
+
+### {{ticket.subject}}
+{{ticket.body}}
+
+### Attributi ticket:
+- **Numero:** #{{ticket.num}}
+- **Tipo:** {{display.type}}
+- **Categoria:** {{display.category}}
+- **Stato:** {{display.status}}
+- **Autore:** {{display.username}}
+- **Assegnatari:** {{display.assignees}}
+- **Scadenza:** {{display.due}}
+- **Tag:** {{display.tags}}
+
+### Link ticket:
+{{links.ticket_url}}

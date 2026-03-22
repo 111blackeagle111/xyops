@@ -1,0 +1,22 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: ⏱️ {{config.client.name}} Job in corso: {{event.title}} -->
+<!-- Title: Job in corso -->
+<!-- Button: Visualizza dettagli | {{links.job_details}} -->
+
+Il seguente job di {{config.client.name}} è in corso:
+
+- **Job ID:** `{{job.id}}`
+- **Evento:** {{event.title}}
+- **Categoria:** {{category.title}}
+- **Plugin:** {{plugin.title}}
+- **Server:** {{nice_server}}
+- **PID:** {{job.pid}}
+- **Tempo trascorso:** {{display.elapsed}}
+- **Utilizzo medio memoria:** {{display.mem}}
+- **Utilizzo medio CPU:** {{display.cpu}}
+
+### Link:
+- [Dettagli job]({{links.job_details}})
+
+### Note evento:
+{{job.notes}}

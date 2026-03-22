@@ -1,0 +1,22 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: {{config.client.name}} Ticket #{{ticket.num}} aggiornato: {{ticket.subject}} -->
+<!-- Title: Ticket {{display.type}} aggiornato -->
+<!-- Button: Visualizza ticket | {{links.ticket_url}} -->
+
+Il seguente ticket {{display.type}} di {{config.client.name}} è stato aggiornato: **#{{ticket.num}}**: {{ticket.subject}}
+
+{{display.changes}}
+
+### Attributi ticket:
+- **Oggetto:** {{ticket.subject}}
+- **Numero:** #{{ticket.num}}
+- **Tipo:** {{display.type}}
+- **Categoria:** {{display.category}}
+- **Stato:** {{display.status}}
+- **Autore:** {{display.username}}
+- **Assegnatari:** {{display.assignees}}
+- **Scadenza:** {{display.due}}
+- **Tag:** {{display.tags}}
+
+### Link ticket:
+{{links.ticket_url}}

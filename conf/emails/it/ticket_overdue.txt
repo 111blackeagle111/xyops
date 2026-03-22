@@ -1,0 +1,19 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: {{config.client.name}} Ticket #{{ticket.num}} scaduto: {{ticket.subject}} -->
+<!-- Title: Ticket scaduto -->
+<!-- Button: Visualizza ticket | {{links.ticket_url}} -->
+
+Il seguente ticket {{display.type}} di {{config.client.name}} è scaduto: **#{{ticket.num}}**: {{ticket.subject}}
+
+### Attributi ticket:
+- **Oggetto:** {{ticket.subject}}
+- **Scadenza:** {{display.due}}
+- **Numero:** #{{ticket.num}}
+- **Tipo:** {{display.type}}
+- **Categoria:** {{display.category}}
+- **Stato:** {{display.status}}
+- **Assegnatari:** {{display.assignees}}
+- **Tag:** {{display.tags}}
+
+### Link ticket:
+{{links.ticket_url}}

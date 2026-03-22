@@ -1,0 +1,18 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: ▶️ {{config.client.name}} Job avviato: {{event.title}} -->
+<!-- Title: Job avviato -->
+<!-- Button: Visualizza dettagli | {{links.job_details}} -->
+
+Il seguente job di {{config.client.name}} è stato avviato:
+
+- **Job ID:** `{{job.id}}`
+- **Evento:** {{event.title}}
+- **Categoria:** {{category.title}}
+- **Plugin:** {{plugin.title}}
+- **Server:** {{nice_server}}
+
+### Link:
+- [Dettagli job]({{links.job_details}})
+
+### Note evento:
+{{job.notes}}

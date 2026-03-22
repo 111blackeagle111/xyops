@@ -1,0 +1,30 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: 📈 {{config.client.name}} Limite superato per job {{action.title}}: {{event.title}} -->
+<!-- Title: Limite superato -->
+<!-- Button: Visualizza dettagli | {{links.job_details}} -->
+
+Il seguente job di {{config.client.name}} ha superato uno o più limiti di risorse configurati:
+
+- **Job ID:** `{{job.id}}`
+- **Evento:** {{event.title}}
+- **Categoria:** {{category.title}}
+- **Plugin:** {{plugin.title}}
+- **Server:** {{nice_server}}
+- **PID:** {{job.pid}}
+- **Tempo trascorso:** {{display.elapsed}}
+- **Utilizzo medio memoria:** {{display.mem}}
+- **Utilizzo medio CPU:** {{display.cpu}}
+
+### Dettagli limite:
+- **Tipo:** {{action.title}}
+- **Origine:** {{action.source}}
+- **Messaggio:** {{action.msg}}
+
+### Azioni intraprese:
+{{action.summary}}
+
+### Link:
+- [Dettagli job]({{links.job_details}})
+
+### Note evento:
+{{job.notes}}

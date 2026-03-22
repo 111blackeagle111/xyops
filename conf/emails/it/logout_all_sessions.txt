@@ -1,0 +1,18 @@
+<!-- To: {{user.email}} -->
+<!-- Subject: Sessioni {{config.client.name}} disconnesse -->
+<!-- Title: Sessioni disconnesse -->
+
+Ciao {{user.full_name}},
+
+Su tua richiesta, abbiamo eliminato tutte le sessioni utente associate al tuo account {{config.client.name}}. Le seguenti sessioni sono state trovate e rimosse:
+
+```
+{{report}}
+```
+
+(Fine del rapporto)
+
+Se hai domande, o se non hai richiesto questa azione, contatta il tuo amministratore di sistema via e-mail.
+
+- Questa richiesta è stata inviata dall'indirizzo IP: {{session.ip}}
+- Utilizzando il seguente user agent: {{useragent}}

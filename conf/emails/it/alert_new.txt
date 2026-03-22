@@ -1,0 +1,35 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: ⚠️ {{config.client.name}} Nuovo alert: {{nice_server}}: {{def.title}} -->
+<!-- Title: Nuovo alert -->
+<!-- Button: Visualizza alert | {{links.alert_url}} -->
+
+Il seguente alert di {{config.client.name}} è stato attivato: **{{def.title}}**
+
+- **Messaggio:** {{alert.message}}
+- **Server:** {{nice_server}}
+- **Hostname:** {{params.hostname}}
+- **Indirizzo IP:** {{nice_ip}}
+- **Gruppi:** {{nice_groups}}
+- **Data/Ora:** {{date_time}}
+- **Espressione:** `{{def.expression}}`
+
+### Link:
+- [Dettaglio alert]({{links.alert_url}})
+- [Vista server live]({{links.server_url}})
+
+### Job attivi:
+{{nice_active_jobs}}
+
+### Note alert:
+{{nice_notes}}
+
+### Informazioni server:
+- **Carico medio CPU:** {{nice_load_avg}}
+- **Tipo CPU:** {{nice_cpu}}
+- **Core CPU:** {{params.data.cpu.cores}}
+- **Virtualizzazione:** {{nice_virt}}
+- **Memoria totale:** {{nice_mem_total}}
+- **Memoria disponibile:** {{nice_mem_avail}}
+- **Utilizzo disco (Root):** {{params.data.mounts.root.use}}%
+- **Sistema operativo:** {{nice_os}}
+- **Uptime:** {{nice_uptime}}

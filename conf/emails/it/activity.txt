@@ -1,0 +1,24 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: {{config.client.name}} Rapporto attività: {{description}} -->
+<!-- Title: Rapporto attività -->
+
+### Riepilogo:
+
+- **Azione:** `{{action}}`
+- **Data/Ora:** {{nice_date_time}}
+- **Conductor primario:** `{{hostID}}`
+
+### Descrizione:
+
+{{description}}
+{{extras}}
+
+### Dettagli:
+
+{{details}}
+
+### Dati:
+
+```json
+{{json}}
+```

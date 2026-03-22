@@ -1,0 +1,37 @@
+<!-- To: {{email_to}} -->
+<!-- Subject: 🛑 {{config.client.name}} Job fallito: {{event.title}} -->
+<!-- Title: Job fallito -->
+<!-- Button: Visualizza dettagli | {{links.job_details}} -->
+
+Il seguente job di {{config.client.name}} è fallito con codice: **{{job.code}}**
+
+- **Job ID:** `{{job.id}}`
+- **Codice errore:** `{{job.code}}`
+- **Evento:** {{event.title}}
+- **Categoria:** {{category.title}}
+- **Plugin:** {{plugin.title}}
+- **Server:** {{nice_server}}
+- **PID:** {{job.pid}}
+- **Completato:** {{display.date_time}}
+- **Tempo trascorso:** {{display.elapsed}}
+- **Metriche prestazioni:** `{{display.perf}}`
+- **Utilizzo medio memoria:** {{display.mem}}
+- **Utilizzo medio CPU:** {{display.cpu}}
+
+### Descrizione errore:
+{{job.description}}
+
+### Link:
+- [Dettagli job]({{links.job_details}})
+- [Scarica log]({{links.job_log}}) ({{display.log_size}})
+
+### Output job:
+```text
+{{log_excerpt}}
+```
+
+### Contenuto utente:
+{{user_content}}
+
+### Note evento:
+{{job.notes}}

@@ -1,0 +1,16 @@
+<!-- To: {{job.email}} -->
+<!-- Subject: {{config.client.name}} Rapporto job interno: {{job.title}} -->
+<!-- Title: Rapporto job interno -->
+
+- **Job ID:** `{{job.id}}`
+- **Titolo job:** {{job.title}}
+- **Tipo job:** {{job.type}}
+- **Richiesto da:** `{{job.username}}`
+- **Conductor primario:** `{{hostID}}`
+- **Avviato:** {{display.started}}
+- **Completato:** {{display.completed}}
+- **Durata:** {{display.elapsed}}
+
+### Dettagli:
+
+{{job.details}}
